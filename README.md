@@ -16,8 +16,11 @@ An interactive memory game built with React where players must select unique Pok
 - PokéAPI
 
 ## Run Locally
+
+```
 npm install
 npm run dev
+```
 
 ## Live Demo
 [https://pokemon-memory-game-ten-pi.vercel.app/]
