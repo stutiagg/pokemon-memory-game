@@ -1,0 +1,43 @@
+.screen-container{
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    text-align: start;
+}
+
+.screen-content{
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: #2e303a;
+    max-width: 90vw;
+    height: 90vh;
+    border-radius: 30px;
+    font-size: 15px;
+    color: white;
+}
+
+button{
+    margin: 5px;
+    height: 40px;
+    width: 200px;
+    border: none;
+    border-radius: 5px;
+    font-size: 20px;
+    color: white;
+}
+
+button:hover{
+    border: 1px solid gainsboro;
+}
+
+.start-button{
+    background-color: rgb(255, 83, 83);
+    
+}
+
+.start-button:hover{
+    background-color: rgb(252, 68, 68);
+}
