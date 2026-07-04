@@ -2,7 +2,7 @@
 
 An interactive memory game built with React where players must select unique Pokémon cards without repeating a choice.
 
-🎮 **Live Demo:** [Play Here](https://your-vercel-url.vercel.app/)  
+🎮 **Live Demo:** [Play Here](https://pokemon-memory-game-ten-pi.vercel.app/)  
 💻 **Source Code:** [GitHub Repository](https://github.com/stutiagg/pokemon-memory-game)
 
 ## Features
